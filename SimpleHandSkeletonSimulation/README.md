@@ -15,11 +15,13 @@ A real-time hand skeleton detection application using Python, OpenCV, and MediaP
 ### 1. Install Dependencies
 
 #### Using pip:
+
 ```bash
 pip install opencv-python mediapipe
 ```
 
 #### Using conda:
+
 ```bash
 # OpenCV
 conda install -c conda-forge opencv
@@ -37,16 +39,19 @@ Save the `hand-skeleton.py` file to your desired directory.
 1. **Run the script** (choose one method):
 
    **Method 1 - Using the batch file (Easiest)**:
+
    ```cmd
    run-hand-skeleton.bat
    ```
-   
+
    **Method 2 - Using conda directly**:
+
    ```cmd
    C:/Users/fatha/anaconda3/Scripts/conda.exe run -p C:\Users\fatha\anaconda3 --no-capture-output python hand-skeleton.py
    ```
-   
+
    **Method 3 - If using regular Python (requires packages installed in that environment)**:
+
    ```cmd
    python hand-skeleton.py
    ```
@@ -71,12 +76,15 @@ Save the `hand-skeleton.py` file to your desired directory.
 ## Technical Details
 
 ### MediaPipe Configuration
+
 - `max_num_hands=2`: Detects up to 2 hands
 - `min_detection_confidence=0.5`: Minimum confidence for initial detection
 - `min_tracking_confidence=0.5`: Minimum confidence for tracking across frames
 
 ### Hand Landmarks
+
 MediaPipe detects 21 hand landmarks:
+
 - **Wrist**: 1 point
 - **Thumb**: 4 points
 - **Index finger**: 4 points
@@ -89,10 +97,12 @@ MediaPipe detects 21 hand landmarks:
 ### Common Issues
 
 1. **"Failed to grab frame from webcam"**
+
    - Check if your webcam is connected and not being used by another application
    - Try changing the camera index: `cv2.VideoCapture(1)` instead of `cv2.VideoCapture(0)`
 
 2. **Import errors**
+
    - Ensure all dependencies are installed in the correct Python environment
    - Try reinstalling: `pip install --upgrade opencv-python mediapipe`
 
